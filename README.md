@@ -60,7 +60,7 @@ Coming soon...
 
 🚀 IT'S FINALLY HAPPENING!
 
-🐶 OFFICIAL RELEASE: NOVEMBER 12, 2026 or maybe 21-25
+🐶 OFFICIAL RELEASE: NOVEMBER 12, 2026 or December xD
 
 ## 📋 CHANGELOG
 
@@ -89,9 +89,9 @@ We truly hope you enjoy using Doggy Client, and we hope you'll be satisfied with
 
 ## 🚀 UPDATE ROADMAP
 
-on november 12 or maybe 21/25 you'll receive **update #1**, along with the very first official release of doggy client!
+on 12 November or maybe 1-5 December you'll receive **update #1**, along with the very first official release of doggy client!
 
-updates **#2 through #10** are planned to roll out gradually over the next **2 years**. that's right! doggy client is a long-term project, and it's planned to keep receiving updates, improvements, and new features throughout these two years.
+updates **#2 through #10** are planned to roll out gradually over the next **4 years**. that's right! doggy client is a long-term project, and it's planned to keep receiving updates, improvements, and new features throughout these two years.
 
 i want doggy client to keep growing with its community. so if you'd like to see new mods or features that don't give players an unfair advantage over others, but simply make the game look better, feel more enjoyable, and stay lightweight, please share your suggestions with me!
 
@@ -106,6 +106,36 @@ More versions, more possibilities, and more ways to enjoy Doggy Client. ❤️�
 **Support Discord Activity Status**
 
 let's build something amazing together. ❤️🌲
+
+----------------------------------------------
+🐾 **Doggy NextGen | Beyond the Limits**
+
+After months of relentless development, research, experimentation, and continuous refinement, Doggy NextGen has reached a new level of performance.
+Reengineering Minecraft 1.8.9 on Java 25 has been a challenging journey fueled by innovation and ambition.
+Powered by a carefully engineered integration of Argentum, Celeritas, Cera, and Pylon, Doggy's FPS optimization system is pushing performance further.
+Reaching nearly 2,000 FPS in recent tests while reducing micro-stutters represents only a fraction of what we have achieved.
+Dedicated chunk, particle, tab list, and memory optimizations deliver a remarkably smoother gameplay experience.
+Projects such as Sarcio, Krypton, PolyPatcher, and Lomka have provided valuable research, inspiration, and selective optimization techniques.
+Our philosophy is simple: maximize performance without sacrificing visual quality or authentic gameplay.
+Special thanks to the developers of Argentum, Ornithe, Celeritas, Cera, Pylon, and the incredible open-source community.
+This project is more than code — it represents months of dedication, setbacks, discoveries, perseverance, and an endless passion for improvement.
+**Doggy NextGen — We don't accept limitations. We engineer beyond them.** 🚀
+
+This achievement is not mine alone. It is the result of the knowledge, experience, and relentless dedication of incredible developers who have spent months, and even years, of their lives engineering the remarkable optimization technologies we see today.
+
+Despite Doggy Client's own FPS Boost system and everything I have accomplished throughout this journey, I cannot yet consider this a complete and independent achievement of my own.
+
+I believe my true success will come when I can take everything I have learned along the way and develop technologies of this caliber from the ground up through my own knowledge and abilities.
+
+To me, this project is not merely a pursuit of higher FPS. It is a journey of learning, personal growth, and a deeper understanding of software engineering.
+
+I sincerely hope that one day I can reach the level of expertise, creativity, and engineering excellence demonstrated by the teams whose resources, knowledge, and achievements have inspired my work.
+
+My deepest gratitude goes to every developer who has generously shared their knowledge and contributed to the open-source community.
+
+**You haven't just created extraordinary software — you've inspired the next generation of developers.**
+
+**You are truly incredible. You have my deepest respect, admiration, and gratitude. ❤️**
 
 ----------------------------------------------
 
