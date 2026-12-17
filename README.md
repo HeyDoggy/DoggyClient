@@ -56,7 +56,7 @@ Get the latest official version of Doggy Client.
 
 ## 📸 SCREENSHOTS
 
-Coming soon...
+![Doggy Client V1.2 - All Mods](https://raw.githubusercontent.com/HeyDoggy/DoggyClient/main/Mods.png)
 
 🚀 IT'S FINALLY HAPPENING!
 
